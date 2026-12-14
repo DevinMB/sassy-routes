@@ -13,7 +13,7 @@ RUN npm run build
 
 # nginx stable serves the static build (Caddy 2.11.x still ships a Go runtime
 # with fixable HIGH CVEs, 2026-10-26).
-FROM nginx:1.30.7-alpine
+FROM nginx:1.30.8-alpine
 # Alpine security fixes land between base image releases; CI's Trivy gate
 # fails on fixable HIGH and CRITICAL findings.
 # Run nginx unprivileged so the container starts with --cap-drop ALL.
